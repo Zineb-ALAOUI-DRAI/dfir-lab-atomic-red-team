@@ -1,0 +1,30 @@
+# Preuves brutes et données d'acquisition — ne pas publier
+*.E01
+*.e01
+*.raw
+*.dd
+*.mem
+*.vmem
+*.mft
+*.hve
+*.evtx
+
+# Sorties volumineuses (triage, timelines)
+KAPE_Output/
+KAPE_Collect/
+*.plaso
+timeline_*.csv
+*_MFTECmd_*.csv
+*_PECmd_*.csv
+*_EvtxECmd_*.csv
+*_Amcache_*.csv
+*_AppCompatCache_*.csv
+*_LECmd_*.csv
+*_JLECmd_*.csv
+*_SBECmd_*.csv
+*_RECmd_*.csv
+
+# Divers
+.DS_Store
+Thumbs.db
+*.tmp
