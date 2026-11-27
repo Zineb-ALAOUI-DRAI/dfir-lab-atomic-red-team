@@ -33,7 +33,7 @@ L'analyse reconstitue la séquence d'attaque à partir de quatre sources indépe
 ├── RAPPORT.md       # rapport d'investigation complet
 └── images/          # captures d'écran de preuve 
 
+```
+## Auteur
 
-## Auteure
-
-**Zineb ALAOUI DRAI** — étudiante ingénieure en cybersécurité et infrastructure réseau, EMSI Casablanca.
+**Zineb ALAOUI DRAI** — étudiante ingénieure en cybersécurité et infrastructure réseau.
